@@ -9,7 +9,7 @@
 
 ## 🙋‍♂️ 소개
 
-- **실제로 쓰이는 서비스를 끝까지 운영하는 신입 프론트엔드 개발자**입니다. 직접 만든 **상담 예약 사이트**는 **교수 3명·학생 22명**이 사용했고, 연구실 변경 같은 운영 요청은 당일 반영했습니다. 일정 조율 웹앱 **Overlap**은 출시 2주 만에 **17명이 가입해 회의 6건을 확정**했고, "스크롤과 칠하기가 겹쳐 불편하다"는 의견을 받은 당일 '길게 눌러 칠하기'로 바꿨습니다.
+- **실제로 쓰이는 서비스를 끝까지 운영하는 신입 프론트엔드 개발자**입니다. 직접 만든 **상담 예약 사이트**는 "대상 학생 절반 이상 사용"을 목표로 시작해 **교수 3명·학생 22명 전원**이 사용했고, 연구실 변경 같은 운영 요청은 당일 반영했습니다. 일정 조율 웹앱 **Overlap**은 "2주 안에 가입 10명"을 목표로 출시해 **2주 만에 16명(목표의 1.6배)이 가입**했고 지금까지 **회의 6건이 확정**됐으며, "스크롤과 칠하기가 겹쳐 불편하다"는 의견을 받은 당일 '길게 눌러 칠하기'로 바꿨습니다.
 - 기능을 만들 때 **"이게 실패하면 사용자는 다음에 무엇을 할 수 있나"**를 먼저 정합니다. 동시 예약 경합, 채팅 전송 실패, 오프라인 진단, 배포 직후 흰 화면처럼 사용자가 막히는 지점을 찾아 복구 경로를 설계해 왔습니다.
 - 팀에서는 **PR 단위로 협업**합니다. PR마다 변경 범위, 테스트·빌드 결과, 검증하지 못한 항목을 남깁니다. 코딩 에이전트로 초안을 만들되, 테스트와 린트를 통과한 코드만 직접 읽고 반영합니다.
 
@@ -28,7 +28,8 @@
 <h3>🗓️ Overlap <sub><sup>팀 회의 일정 조율 웹앱</sup></sub></h3>
 <p><img src="https://img.shields.io/badge/%EC%9A%B4%EC%98%81_%EC%A4%91-34C38F?style=flat-square" alt="운영 중"/> <sub>2026.11 · 개인 · 기획·개발·운영</sub></p>
 <p>각자 되는 시간을 칠하면 모두가 겹치는 시간을 찾아 제안합니다. 서너 번씩 오가던 일정 조율 연락을 한 번 입력으로 줄였고, 사용자 의견은 받은 당일 기능으로 반영했습니다.</p>
-<p><b>6</b> <sub>확정한 회의 · 2~7명</sub> &nbsp;&nbsp; <b>14</b> <sub>일정 입력 사용자 · 가입 17</sub></p>
+<p><b>목표 → 성과</b> <sub>출시 2주 안에 가입 10명·약속 확정 2회 → 2주째 가입 16명(1.6배), 5명 이상 참여한 회의 3건 확정</sub></p>
+<p><b>6</b> <sub>확정한 회의 · 2~7명</sub> &nbsp;&nbsp; <b>14</b> <sub>일정 입력 사용자 · 가입 19</sub></p>
 <p><code>React 18</code> <code>Vite</code> <code>Supabase</code> <code>PWA</code></p>
 <p><a href="https://portfoliokhy.vercel.app/projects/overlap"><b>문제와 해결 과정 · 직접 눌러 보기 →</b></a> &nbsp;·&nbsp; <a href="https://overlap-liard.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/khy1121/overlap">Code</a></p>
 </td>
@@ -43,6 +44,7 @@
 <h3>📅 상담 예약 <sub><sup>교수 상담 예약 시스템</sup></sub></h3>
 <p><img src="https://img.shields.io/badge/%EC%9A%B4%EC%98%81_%EC%A4%91-34C38F?style=flat-square" alt="운영 중"/> <sub>2026.09 – · 개인 · 기획·개발·운영</sub></p>
 <p>교수 3명이 학생 22명에게 일일이 물어 만들던 상담 시간표를 예약 사이트로 바꿨습니다. 같은 시간대에 동시에 들어온 예약은 Redis SET NX로 먼저 온 요청만 받고 늦은 요청은 409로 거절합니다. 연구실 변경 같은 운영 요청은 당일 반영했습니다.</p>
+<p><b>목표 → 성과</b> <sub>교수 실사용 + 대상 학생 절반 이상 사용 → 교수 3명 실사용, 학생 22명 전원(참여율 100%)</sub></p>
 <p><b>25</b> <sub>사용자 · 교수 3 · 학생 22</sub></p>
 <p><code>Next.js 16</code> <code>TypeScript</code> <code>Upstash Redis</code></p>
 <p><a href="https://portfoliokhy.vercel.app/projects/omfres"><b>문제와 해결 과정 · 직접 눌러 보기 →</b></a> &nbsp;·&nbsp; <a href="https://onlyonereservation.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/khy1121/omfres">Code</a></p>
@@ -58,6 +60,7 @@
 <h3>🚗 붕붕어스 <sub><sup>커플 드라이브 기록 웹앱</sup></sub></h3>
 <p><img src="https://img.shields.io/badge/%EC%A2%85%EB%A3%8C-6B7280?style=flat-square" alt="종료"/> <sub>2026.10 – 11 · 4호선톤 해커톤 · 프론트엔드 2인 · 인증·홈·기록 지도·커플 연결 담당</sub></p>
 <p>연인과 함께한 드라이브를 기록하고, 테마별 장소 추천과 기록 지도로 다시 떠날 곳을 찾는 모바일 웹앱입니다.</p>
+<p><b>목표 → 성과</b> <sub>로그인 화면 LCP를 Core Web Vitals '나쁨'(4초 초과)에서 벗어나게 → 5.07초에서 3.86초, Lighthouse 77→84점 (모바일 10회 중앙값)</sub></p>
 <p><b>첫 요청 401 해결</b> <sub>앱을 다시 열면 토큰 없이 나가던 요청 · 재현 테스트 추가</sub> &nbsp;&nbsp; <b>Storybook</b> <sub>PR마다 화면 변경 비교</sub></p>
 <p><code>React 19</code> <code>TypeScript</code> <code>Vite</code> <code>Storybook</code> <code>Chromatic</code></p>
 <p><a href="https://portfoliokhy.vercel.app/projects/bbung"><b>문제와 해결 과정 · 직접 눌러 보기 →</b></a> &nbsp;·&nbsp; <a href="https://2026-line4thon-team6-fe.vercel.app/">Live</a> &nbsp;·&nbsp; <a href="https://github.com/2026-line4thon-team6/2026-line4thon-team6-FE">Code</a></p>
@@ -69,9 +72,9 @@
 
 | 프로젝트 | 상태 | 기간 · 팀 | 핵심 | 링크 |
 |---|:---:|---|---|---|
-| 📚 **[NADOK](https://portfoliokhy.vercel.app/projects/nadok)**<br/><sub>독서 기록 · 감정 분석</sub> | <img src="https://img.shields.io/badge/%EC%A2%85%EB%A3%8C-6B7280?style=flat-square" alt="종료"/> | 2026.05 – 08 · 팀 · 프론트엔드 담당 | 🏆 교내 해커톤 대상, 배포 직후 흰 화면 복구, 첫 방문 전송량 23→2.3MB | [상세](https://portfoliokhy.vercel.app/projects/nadok) · [Live](https://bugitone.vercel.app) · [Code](https://github.com/khy1121/bugitone) |
-| 🌱 **[Cropy](https://portfoliokhy.vercel.app/projects/cropy)**<br/><sub>오프라인 농작물 병해 진단</sub> | <img src="https://img.shields.io/badge/%EC%A2%85%EB%A3%8C-6B7280?style=flat-square" alt="종료"/> | 2026.07 – 11 · 산학협력 팀 5인 · 팀장 | 통신이 끊겨도 브라우저에서 진단·저장(ONNX Runtime Web·Service Worker·IndexedDB), 연결되면 동기화, 헷갈리는 결과는 재촬영 안내 | [상세](https://portfoliokhy.vercel.app/projects/cropy) · [Live](https://43.202.14.204.sslip.io/) · [Code](https://github.com/hs-cropy/Cropy) |
-| ✈️ **[MCM Boarding Pass](https://portfoliokhy.vercel.app/projects/boardingpass)**<br/><sub>패션 브랜드 매장 체험 웹</sub> | <img src="https://img.shields.io/badge/%EC%A2%85%EB%A3%8C-6B7280?style=flat-square" alt="종료"/> | 2026.07 – 08 · 해커톤 팀 6인 · FE 총괄 | 인증 상태 3단계 구분, 실서버 API 30/31 연동 | [상세](https://portfoliokhy.vercel.app/projects/boardingpass) · [Live](https://boardingpass-seven.vercel.app) · [Code](https://github.com/Hsu-Likelion-14th-Hackathon/FE) |
+| 📚 **[NADOK](https://portfoliokhy.vercel.app/projects/nadok)**<br/><sub>독서 기록 · 감정 분석</sub> | <img src="https://img.shields.io/badge/%EC%A2%85%EB%A3%8C-6B7280?style=flat-square" alt="종료"/> | 2026.05 – 08 · 팀 · 프론트엔드 담당 | 🏆 교내 해커톤 대상 · 목표 Lighthouse 90점 이상 → 서재 94점·마이페이지 97점 · 첫 방문 사전 캐시 23→2.3MB, 배포 직후 흰 화면 복구 | [상세](https://portfoliokhy.vercel.app/projects/nadok) · [Live](https://bugitone.vercel.app) · [Code](https://github.com/khy1121/bugitone) |
+| ✈️ **[MCM Boarding Pass](https://portfoliokhy.vercel.app/projects/boardingpass)**<br/><sub>패션 브랜드 매장 체험 웹</sub> | <img src="https://img.shields.io/badge/%EC%A2%85%EB%A3%8C-6B7280?style=flat-square" alt="종료"/> | 2026.07 – 08 · 해커톤 팀 6인 · FE 총괄 | 목표 "제출 1주 전까지 실서버 연동" → 약 5일 앞당겨 API 30/31 연동, 남은 기간 실서버 테스트로 가입 이탈·409 가입 루프 수정 · 인증 상태 3단계 구분 | [상세](https://portfoliokhy.vercel.app/projects/boardingpass) · [Live](https://boardingpass-seven.vercel.app) · [Code](https://github.com/Hsu-Likelion-14th-Hackathon/FE) |
+| 🌱 **[Cropy](https://portfoliokhy.vercel.app/projects/cropy)**<br/><sub>오프라인 농작물 병해 진단</sub> | <img src="https://img.shields.io/badge/%EC%A2%85%EB%A3%8C-6B7280?style=flat-square" alt="종료"/> | 2026.09 – 11 · 산학협력 팀 5인 · 팀장 | 병해 분류 목표 test 정확도 85% → 98.7%(작업자 분리 test, Macro F1 0.917) · 통신이 끊겨도 브라우저에서 진단·저장(ONNX Runtime Web·Service Worker·IndexedDB), 연결되면 동기화, 헷갈리는 결과는 재촬영 안내 | [상세](https://portfoliokhy.vercel.app/projects/cropy) · [Live](https://43.202.14.204.sslip.io/) · [Code](https://github.com/hs-cropy/Cropy) |
 | ⏳ **[할 일 이자](https://portfoliokhy.vercel.app/projects/timebank)**<br/><sub>미루면 이자가 붙는 할 일 앱</sub> | <img src="https://img.shields.io/badge/%EC%A7%84%ED%96%89_%EC%A4%91-F2B544?style=flat-square" alt="진행 중"/> | 2026.11 – · 개인 | 하루 10% 복리 이자 계산, 기기 우선 저장·동기화, RLS 교차 점검 | [상세](https://portfoliokhy.vercel.app/projects/timebank) |
 
 ---
@@ -94,17 +97,17 @@
 
 | 기간 | 활동 | 내용 |
 |---|---|---|
-| 2026.07 ~ 2026.11 | **Cropy 산학협력 프로젝트** · 팀장 | 팀 5인. 통신이 끊겨도 브라우저에서 진단·저장하는 오프라인 기능 구현, 기획과 팀 운영(스프린트·이슈·PR) 담당 |
-| 2026.03 ~ 2026.07 | **멋쟁이사자처럼 14기** · 프론트엔드 트랙 | React 과정 수료. 교내 해커톤 **대상**(NADOK), 연합 해커톤 FE 총괄(MCM) |
+| 2026.03 ~ 2026.12 | **멋쟁이사자처럼 14기** · 프론트엔드 트랙 | React 과정 수료. 교내 해커톤 **대상**(NADOK), 연합 해커톤 FE 총괄(MCM) |
 | 2026.08 ~ 진행 중 | **창업동아리 · 바더** · 기획 담당 | AI가 먼저 전화를 걸어 대화하고 1인칭 일기를 써 주는 서비스 기획(기획서 v1.6). 기능 명세서·화면 설계서·디자인 스펙 작성, 알파 테스트 지표 설계 |
+| 2026.09 ~ 2026.11 | **Cropy 산학협력 프로젝트** · 팀장 | 팀 5인. 통신이 끊겨도 브라우저에서 진단·저장하는 오프라인 기능 구현, 기획과 팀 운영(스프린트·이슈·PR) 담당 |
 
 ---
 
 ## 🎓 학력 및 자격
 
-- **한성대학교 컴퓨터공학부 웹공학트랙** · 2021.03 ~ 2027.02 (졸업예정) · 전공 평점 **3.94/4.5**
+- **한성대학교 컴퓨터공학부 웹공학트랙** · 2021.03 ~ 2027.02 (졸업예정) · 학점 **3.95/4.5**
 - 단과대 최우수 장학금 (3학년 2학기)
-- **SQLD** (2026.09) · **정보처리기사** (2026.12 취득 예정)
+- **SQLD** (2026.09) · **정보처리기사** 필기 합격 (2026.09, 실기 결과 2026.12 발표 예정)
 - **멋쟁이사자처럼 교내 해커톤 대상** (2026.05)
 
 ---
